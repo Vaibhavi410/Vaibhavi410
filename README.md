@@ -1,7 +1,5 @@
 # 💫 About Me:
-Hi, I'm Vaibhavi! 👋 I'm a second-year AI & Data Science student with experience in frontend and backend development. I'm studying machine learning to prepare for a career as an ML engineer or data scientist.
-
-I practice data structures and algorithms in Java on LeetCode and write about what I learn on Medium.
+I'm an AI & Data Science student with experience in web development. Currently exploring machine learning, sharpening my problem-solving skills, and writing about what I learn along the way.
 
 ## 🌐 Socials:
 Have a project idea or a question about an article? I'd love to hear from you.
