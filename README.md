@@ -7,16 +7,6 @@ Have a project idea or a question about an article? I'd love to hear from you.
 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:g.vaibhavi410@gmail.com) [![Medium](https://img.shields.io/badge/Medium-121212?logo=medium&logoColor=white)](https://medium.com/@g.vaibhavi410) 
 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react) ![Node.js](https://img.shields.io/badge/Node.js-36733B?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-282C34?style=for-the-badge&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-
-## 🌱 Currently Learning
-
-`Machine Learning` `NumPy` `Pandas` `Scikit-learn`
-
 ## ✍️ Writing on Medium
 
 - [Understanding EDA](https://medium.com/@g.vaibhavi410/understanding-eda-910ccad1bef0)
