@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm an AI & Data Science student with experience in web development. Currently exploring machine learning, sharpening my problem-solving skills, and writing about what I learn along the way.
+I'm an Second year AI & Data Science student with experience in web development. Currently exploring machine learning, sharpening my problem-solving skills, and writing about what I learn along the way.
 
 
 ## 🌐 Socials:
